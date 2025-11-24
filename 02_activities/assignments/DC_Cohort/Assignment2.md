@@ -55,6 +55,8 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 ```
 Your answer...
+
+The customer_address table can contain customer_id (to identify the customer), sale_id (to identify the sale), then the unit number, street address, postal code, city, province, and country. Type 1 will update old data with new ones (so old data is deleted) - for example, if there are more than 5 instances of the same customer, it will delete the oldest data collected of that customer, while type 2 will add new rows for new data (so all data is kept). 
 ```
 
 ***
@@ -184,4 +186,9 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 ```
 Your thoughts...
+
+AI is often touted as being autonomous, but there is a lot of human involvement that looks invisible; this is similar to many industries, such as clothing, diamonds, etc. With neural networks, from the user's perspective, it seems like the computer is doing all the work - people may also be thinking that there are engineers that are building code. But, most people don't realize there are lots of other people involved doing the fundamental work like data annotators - the huge amount of data, along with long hours and low pay, makes rise to a new form of labour exploitation in this day and age. Similarly, there are issues about how much energy and resources are going into developing these models, cleaning the data, etc. 
+
+Along with this, it is also important to consider that those who are doing this fundamental work may be introducing bias into the data, even if it is subtle. This can trickle down through to e.g. neural networks, ChatGPT, and can compound over time. With the trust the general public has in AI always/mostly being correct, it can create problems in the future, and over time, may alter society's perception of concepts. 
+
 ```
